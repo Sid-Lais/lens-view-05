@@ -1,17 +1,16 @@
-import { 
-  MessageSquare, 
-  Users, 
-  TrendingUp, 
-  Settings, 
-  PieChart, 
-  Activity,
-  Calendar,
-  Target,
-  FileText,
-  BarChart3
-} from "lucide-react";
+// This file has been deleted.
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import {
+    BarChart3,
+    Calendar,
+    FileText,
+    MessageSquare,
+    Settings,
+    Target,
+    TrendingUp,
+    Users
+} from "lucide-react";
 
 const sidebarItems = [
   { icon: BarChart3, label: "Dashboard", isActive: true, href: "/" },
@@ -32,21 +31,21 @@ export const Sidebar = () => {
         <h1 className="text-xl font-bold text-foreground">Reddit Comment Management</h1>
         <p className="text-sm text-muted-foreground mt-1">Manage all your Reddit content and engagement</p>
       </div>
-      
+
       <nav className="flex-1 p-4 space-y-1">
         {sidebarItems.map((item) => {
           const Icon = item.icon;
           const isClickable = item.href;
-          
+
           if (isClickable) {
             return (
-              <a 
+              <a
                 key={item.label}
                 href={item.href}
                 className={cn(
                   "w-full justify-start text-left font-medium flex items-center px-3 py-2 rounded-md transition-colors",
-                  item.isActive 
-                    ? "bg-primary text-primary-foreground" 
+                  item.isActive
+                    ? "bg-primary text-primary-foreground"
                     : "text-muted-foreground hover:text-foreground hover:bg-accent"
                 )}
               >
@@ -55,15 +54,15 @@ export const Sidebar = () => {
               </a>
             );
           }
-          
+
           return (
             <Button
               key={item.label}
               variant={item.isActive ? "secondary" : "ghost"}
               className={cn(
                 "w-full justify-start text-left font-medium",
-                item.isActive 
-                  ? "bg-primary text-primary-foreground" 
+                item.isActive
+                  ? "bg-primary text-primary-foreground"
                   : "text-muted-foreground hover:text-foreground hover:bg-accent"
               )}
             >
@@ -73,7 +72,7 @@ export const Sidebar = () => {
           );
         })}
       </nav>
-      
+
       <div className="p-4 border-t border-border">
         <div className="flex items-center space-x-3">
           <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">

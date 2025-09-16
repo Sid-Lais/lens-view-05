@@ -1,7 +1,8 @@
-import { Card } from "@/components/ui/card";
+// This file has been deleted.
 import { Badge } from "@/components/ui/badge";
-import { Target, TrendingUp, Eye, Users } from "lucide-react";
-import { BarChart, Bar, XAxis, YAxis, ResponsiveContainer, PieChart, Pie, Cell } from "recharts";
+import { Card } from "@/components/ui/card";
+import { Eye, Target, Users } from "lucide-react";
+import { Bar, BarChart, Cell, Pie, PieChart, ResponsiveContainer, XAxis, YAxis } from "recharts";
 
 const competitorData = [
   { name: "WATI", mentions: 12, sentiment: "neutral", marketShare: 25 },
@@ -34,18 +35,18 @@ export const CompetitorTracker = () => {
           {competitorData.map((competitor, index) => (
             <div key={competitor.name} className="flex items-center justify-between p-3 border border-border rounded-lg">
               <div className="flex items-center space-x-3">
-                <div 
-                  className="w-3 h-3 rounded-full" 
+                <div
+                  className="w-3 h-3 rounded-full"
                   style={{ backgroundColor: COLORS[index] }}
                 />
                 <span className="font-medium text-foreground">{competitor.name}</span>
-                <Badge 
+                <Badge
                   variant={
-                    competitor.sentiment === "positive" ? "default" : 
+                    competitor.sentiment === "positive" ? "default" :
                     competitor.sentiment === "negative" ? "destructive" : "secondary"
                   }
                   className={`text-xs ${
-                    competitor.sentiment === "positive" ? "bg-success text-success-foreground" : 
+                    competitor.sentiment === "positive" ? "bg-success text-success-foreground" :
                     competitor.sentiment === "negative" ? "bg-destructive text-destructive-foreground" : ""
                   }`}
                 >
@@ -91,13 +92,13 @@ export const CompetitorTracker = () => {
         <div className="h-64 mb-6">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={threadData}>
-              <XAxis 
-                dataKey="month" 
+              <XAxis
+                dataKey="month"
                 axisLine={false}
                 tickLine={false}
                 tick={{ fontSize: 12, fill: "hsl(var(--muted-foreground))" }}
               />
-              <YAxis 
+              <YAxis
                 axisLine={false}
                 tickLine={false}
                 tick={{ fontSize: 12, fill: "hsl(var(--muted-foreground))" }}

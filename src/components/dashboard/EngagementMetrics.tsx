@@ -1,10 +1,11 @@
-import { Card } from "@/components/ui/card";
+// This file has been deleted.
 import { Badge } from "@/components/ui/badge";
-import { TrendingUp, MessageSquare, ThumbsUp, Users, Clock } from "lucide-react";
+import { Card } from "@/components/ui/card";
+import { Clock, MessageSquare, ThumbsUp, TrendingUp } from "lucide-react";
 
 const engagementData = [
   {
-    subreddit: "r/MarketingAutomation", 
+    subreddit: "r/MarketingAutomation",
     comments: 8,
     avgUpvotes: 12.3,
     avgReplies: 3.2,
@@ -14,7 +15,7 @@ const engagementData = [
   },
   {
     subreddit: "r/webdeveloperjobs",
-    comments: 4, 
+    comments: 4,
     avgUpvotes: 8.1,
     avgReplies: 1.8,
     avgKarma: 28,
@@ -25,7 +26,7 @@ const engagementData = [
     subreddit: "r/whatsapp",
     comments: 6,
     avgUpvotes: 15.7,
-    avgReplies: 4.1, 
+    avgReplies: 4.1,
     avgKarma: 62,
     responseTime: "1.8h",
     trend: "up"
@@ -36,7 +37,7 @@ const engagementData = [
     avgUpvotes: 6.2,
     avgReplies: 2.3,
     avgKarma: 19,
-    responseTime: "6.2h", 
+    responseTime: "6.2h",
     trend: "neutral"
   }
 ];
@@ -51,28 +52,28 @@ export const EngagementMetrics = () => {
 
       <div className="space-y-4">
         {engagementData.map((item, index) => (
-          <div 
-            key={item.subreddit} 
+          <div
+            key={item.subreddit}
             className="group p-4 border border-border rounded-lg hover:bg-accent/30 hover:shadow-lg hover:border-accent/50 transition-all duration-300 ease-out hover:scale-[1.02] animate-fade-in"
             style={{ animationDelay: `${index * 0.1}s` }}
           >
             <div className="flex items-center justify-between mb-3">
               <div className="flex items-center space-x-2">
                 <span className="font-medium text-primary group-hover:text-primary/80 transition-colors duration-200">{item.subreddit}</span>
-                <Badge 
-                  variant="secondary" 
+                <Badge
+                  variant="secondary"
                   className="text-xs transform group-hover:scale-105 transition-transform duration-200"
                 >
                   {item.comments} comments
                 </Badge>
               </div>
-              <Badge 
+              <Badge
                 variant={item.trend === "up" ? "default" : item.trend === "down" ? "destructive" : "secondary"}
                 className={`transform group-hover:scale-105 transition-all duration-200 ${
-                  item.trend === "up" 
-                    ? "bg-success text-success-foreground" 
+                  item.trend === "up"
+                    ? "bg-success text-success-foreground"
                     : item.trend === "down"
-                    ? "bg-destructive text-destructive-foreground" 
+                    ? "bg-destructive text-destructive-foreground"
                     : "bg-muted text-muted-foreground"
                 }`}
               >
@@ -90,7 +91,7 @@ export const EngagementMetrics = () => {
                 <div className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-200">{item.avgUpvotes}</div>
                 <div className="text-xs text-muted-foreground">Avg Upvotes</div>
               </div>
-              
+
               <div className="text-center group-hover:transform group-hover:translateY-[-2px] transition-all duration-300 delay-75">
                 <div className="flex items-center justify-center mb-1">
                   <MessageSquare className="h-4 w-4 text-muted-foreground mr-1 group-hover:text-primary/70 transition-colors duration-200" />
@@ -98,7 +99,7 @@ export const EngagementMetrics = () => {
                 <div className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-200">{item.avgReplies}</div>
                 <div className="text-xs text-muted-foreground">Avg Replies</div>
               </div>
-              
+
               <div className="text-center group-hover:transform group-hover:translateY-[-2px] transition-all duration-300 delay-150">
                 <div className="flex items-center justify-center mb-1">
                   <TrendingUp className="h-4 w-4 text-muted-foreground mr-1 group-hover:text-primary/70 transition-colors duration-200" />
@@ -106,7 +107,7 @@ export const EngagementMetrics = () => {
                 <div className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors duration-200">{item.avgKarma}</div>
                 <div className="text-xs text-muted-foreground">Karma Gain</div>
               </div>
-              
+
               <div className="text-center group-hover:transform group-hover:translateY-[-2px] transition-all duration-300 delay-200">
                 <div className="flex items-center justify-center mb-1">
                   <Clock className="h-4 w-4 text-muted-foreground mr-1 group-hover:text-primary/70 transition-colors duration-200" />

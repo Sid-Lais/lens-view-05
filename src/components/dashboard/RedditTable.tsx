@@ -1,16 +1,17 @@
-import { Card } from "@/components/ui/card";
+// This file has been deleted.
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { MoreHorizontal, Eye, Edit, Trash2, ExternalLink } from "lucide-react";
+import { Card } from "@/components/ui/card";
 import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
+    DropdownMenu,
+    DropdownMenuContent,
+    DropdownMenuItem,
+    DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { Edit, ExternalLink, Eye, MoreHorizontal, Trash2 } from "lucide-react";
 
 const redditData = [
-  { 
+  {
     id: 1,
     category: "Competitor Targeting",
     targetedSubreddit: "r/MarketingAutomation",
@@ -26,30 +27,30 @@ const redditData = [
   },
   {
     id: 2,
-    category: "Competitor Targeting", 
+    category: "Competitor Targeting",
     targetedSubreddit: "r/webdeveloperjobs",
     title: "Connect Botpress to WATI for WhatsApp ...",
     redditPostUrl: "Post Link",
-    commentApprovalStatus: "Approved", 
+    commentApprovalStatus: "Approved",
     textOfEngagement: "I've used WATI before, honestly only pick it if you...",
     datePublished: "08/09/2025",
     customerComments: "",
-    publishedLink: "View Link", 
+    publishedLink: "View Link",
     redditUsername: "SidLab351",
     postedCommentStatus: "Live"
   },
   {
     id: 3,
     category: "Competitor Targeting",
-    targetedSubreddit: "r/whatsapp", 
+    targetedSubreddit: "r/whatsapp",
     title: "Is there anyone using Respond.io? App to...",
     redditPostUrl: "Post Link",
     commentApprovalStatus: "Approved",
-    textOfEngagement: "I've been using Respond.io for over a year and...", 
+    textOfEngagement: "I've been using Respond.io for over a year and...",
     datePublished: "08/09/2025",
     customerComments: "",
     publishedLink: "View Link",
-    redditUsername: "SidLab351", 
+    redditUsername: "SidLab351",
     postedCommentStatus: "Removed"
   },
   {
@@ -57,7 +58,7 @@ const redditData = [
     category: "Competitor Targeting",
     targetedSubreddit: "r/software",
     title: "Good communication platform for a start-...",
-    redditPostUrl: "Post Link", 
+    redditPostUrl: "Post Link",
     commentApprovalStatus: "Approved",
     textOfEngagement: "Considering your scale and list of required features...",
     datePublished: "05/09/2025",
@@ -81,7 +82,7 @@ export const RedditTable = () => {
           </div>
         </div>
       </div>
-      
+
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead>
@@ -119,7 +120,7 @@ export const RedditTable = () => {
                   </Button>
                 </td>
                 <td className="p-3">
-                  <Badge 
+                  <Badge
                     variant="secondary"
                     className="text-xs bg-success/10 text-success border-success/20"
                   >
@@ -145,11 +146,11 @@ export const RedditTable = () => {
                   <span className="text-xs text-foreground">{row.redditUsername}</span>
                 </td>
                 <td className="p-3">
-                  <Badge 
+                  <Badge
                     variant={row.postedCommentStatus === "Live" ? "default" : row.postedCommentStatus === "Removed" ? "destructive" : "secondary"}
                     className={`text-xs ${
-                      row.postedCommentStatus === "Live" 
-                        ? "bg-success text-success-foreground" 
+                      row.postedCommentStatus === "Live"
+                        ? "bg-success text-success-foreground"
                         : row.postedCommentStatus === "Removed"
                         ? "bg-destructive text-destructive-foreground"
                         : "bg-warning/10 text-warning border-warning/20"

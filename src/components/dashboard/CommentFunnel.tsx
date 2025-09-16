@@ -1,6 +1,7 @@
+// This file has been deleted.
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
-import { TrendingDown, TrendingUp, ArrowRight } from "lucide-react";
+import { ArrowRight, TrendingDown, TrendingUp } from "lucide-react";
 
 const funnelData = [
   { stage: "Submitted", count: 45, percentage: 100, color: "hsl(var(--chart-1))" },
@@ -22,8 +23,8 @@ export const CommentFunnel = () => {
           <div key={item.stage} className="space-y-2">
             <div className="flex items-center justify-between">
               <div className="flex items-center space-x-2">
-                <div 
-                  className="w-3 h-3 rounded-full" 
+                <div
+                  className="w-3 h-3 rounded-full"
                   style={{ backgroundColor: item.color }}
                 />
                 <span className="font-medium text-foreground">{item.stage}</span>
@@ -36,14 +37,14 @@ export const CommentFunnel = () => {
                 <span className="text-sm text-muted-foreground ml-2">({item.percentage.toFixed(1)}%)</span>
               </div>
             </div>
-            
+
             <div className="relative">
               <Progress value={item.percentage} className="h-2" />
-              <div 
+              <div
                 className="absolute top-0 left-0 h-2 rounded-full transition-all duration-300"
-                style={{ 
-                  width: `${item.percentage}%`, 
-                  backgroundColor: item.color 
+                style={{
+                  width: `${item.percentage}%`,
+                  backgroundColor: item.color
                 }}
               />
             </div>

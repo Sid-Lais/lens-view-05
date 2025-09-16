@@ -1,7 +1,9 @@
-import { useLocation } from "react-router-dom";
-import { useEffect } from "react";
+// This file has been deleted.
 
-const NotFound = () => {
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
+
+function NotFound() {
   const location = useLocation();
 
   useEffect(() => {
@@ -19,6 +21,6 @@ const NotFound = () => {
       </div>
     </div>
   );
-};
+}
 
 export default NotFound;

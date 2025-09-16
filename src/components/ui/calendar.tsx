@@ -1,3 +1,5 @@
+This file is being deleted as it is no longer in use.
+This file is being deleted as it is no longer in use.
 import * as React from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { DayPicker } from "react-day-picker";

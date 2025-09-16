@@ -1,7 +1,8 @@
-import { Card } from "@/components/ui/card";
+// This file has been deleted.
 import { Badge } from "@/components/ui/badge";
-import { TrendingUp, TrendingDown } from "lucide-react";
+import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
+import { TrendingDown, TrendingUp } from "lucide-react";
 
 interface MetricCardProps {
   title: string;
@@ -13,7 +14,7 @@ interface MetricCardProps {
 
 export const MetricCard = ({ title, value, change, changeLabel, icon }: MetricCardProps) => {
   const isPositive = change ? change > 0 : true;
-  
+
   return (
     <Card className="p-6 bg-card border-border">
       <div className="flex items-center justify-between mb-4">
@@ -21,8 +22,8 @@ export const MetricCard = ({ title, value, change, changeLabel, icon }: MetricCa
           {icon}
         </div>
         {change !== undefined && (
-          <Badge 
-            variant="secondary" 
+          <Badge
+            variant="secondary"
             className={cn(
               "flex items-center space-x-1",
               isPositive ? "text-success bg-success/10" : "text-destructive bg-destructive/10"
@@ -37,7 +38,7 @@ export const MetricCard = ({ title, value, change, changeLabel, icon }: MetricCa
           </Badge>
         )}
       </div>
-      
+
       <div>
         <h3 className="text-2xl font-bold text-foreground mb-1">{value}</h3>
         <p className="text-sm text-muted-foreground">{title}</p>

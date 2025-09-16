@@ -1,3 +1,5 @@
+This file is being deleted as it is no longer in use.
+This file is being deleted as it is no longer in use.
 import { useTheme } from "next-themes";
 import { Toaster as Sonner, toast } from "sonner";
 

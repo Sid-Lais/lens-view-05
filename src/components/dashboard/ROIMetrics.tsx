@@ -1,7 +1,8 @@
-import { Card } from "@/components/ui/card";
+// This file has been deleted.
 import { Badge } from "@/components/ui/badge";
-import { DollarSign, Users, TrendingUp, Award, ArrowUpRight, ArrowDownRight } from "lucide-react";
-import { LineChart, Line, XAxis, YAxis, ResponsiveContainer, Area, AreaChart } from "recharts";
+import { Card } from "@/components/ui/card";
+import { ArrowDownRight, ArrowUpRight, DollarSign, TrendingUp, Users } from "lucide-react";
+import { Area, AreaChart, ResponsiveContainer, XAxis, YAxis } from "recharts";
 
 const roiData = [
   { month: "Jan", leads: 4, conversions: 1, revenue: 2400 },
@@ -29,7 +30,7 @@ export const ROIMetrics = () => {
           <div className="relative inline-block">
             <div className="text-6xl font-bold text-foreground">{influenceScore}</div>
             <div className="text-lg text-muted-foreground">/100</div>
-            <Badge 
+            <Badge
               variant={scoreChange > 0 ? "default" : "destructive"}
               className={`absolute -top-2 -right-8 ${
                 scoreChange > 0 ? "bg-success text-success-foreground" : "bg-destructive text-destructive-foreground"
@@ -72,7 +73,7 @@ export const ROIMetrics = () => {
             </div>
             <span className="text-lg font-bold text-foreground">56</span>
           </div>
-          
+
           <div className="flex items-center justify-between p-3 bg-muted/30 rounded-lg">
             <div className="flex items-center space-x-2">
               <TrendingUp className="h-4 w-4 text-success" />
@@ -80,7 +81,7 @@ export const ROIMetrics = () => {
             </div>
             <span className="text-lg font-bold text-foreground">19</span>
           </div>
-          
+
           <div className="flex items-center justify-between p-3 bg-muted/30 rounded-lg">
             <div className="flex items-center space-x-2">
               <DollarSign className="h-4 w-4 text-chart-3" />
@@ -112,13 +113,13 @@ export const ROIMetrics = () => {
                   <stop offset="95%" stopColor="hsl(var(--chart-3))" stopOpacity={0}/>
                 </linearGradient>
               </defs>
-              <XAxis 
-                dataKey="month" 
+              <XAxis
+                dataKey="month"
                 axisLine={false}
                 tickLine={false}
                 tick={{ fontSize: 12, fill: "hsl(var(--muted-foreground))" }}
               />
-              <YAxis 
+              <YAxis
                 axisLine={false}
                 tickLine={false}
                 tick={{ fontSize: 12, fill: "hsl(var(--muted-foreground))" }}
