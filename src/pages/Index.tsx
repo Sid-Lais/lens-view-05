@@ -1,49 +1,37 @@
-import { Sidebar } from "@/components/dashboard/Sidebar";
+
+import { CommentFunnel } from "@/components/dashboard/CommentFunnel";
+import { CompetitorTracker } from "@/components/dashboard/CompetitorTracker";
 import { DashboardHeader } from "@/components/dashboard/DashboardHeader";
-import { MetricCard } from "@/components/dashboard/MetricCard";
-import { RedditTable } from "@/components/dashboard/RedditTable";
-import { MessageSquare, CheckCircle, Clock, AlertCircle } from "lucide-react";
+import { EngagementMetrics } from "@/components/dashboard/EngagementMetrics";
+import { ROIMetrics } from "@/components/dashboard/ROIMetrics";
+import { Sidebar } from "@/components/dashboard/Sidebar";
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-dashboard-bg">
       <div className="flex">
         <Sidebar />
-        
+
         <div className="flex-1 flex flex-col">
           <DashboardHeader />
-          
+
           <main className="flex-1 p-6 space-y-6">
-            {/* Metrics Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              <MetricCard
-                title="Total Comments"
-                value="12"
-                changeLabel="comments posted"
-                icon={<MessageSquare className="h-5 w-5 text-primary" />}
-              />
-              <MetricCard
-                title="Approved"
-                value="12"
-                changeLabel="comments approved"
-                icon={<CheckCircle className="h-5 w-5 text-success" />}
-              />
-              <MetricCard
-                title="Live Comments"
-                value="9"
-                changeLabel="currently live"
-                icon={<CheckCircle className="h-5 w-5 text-success" />}
-              />
-              <MetricCard
-                title="Under Review"
-                value="1"
-                changeLabel="awaiting approval"
-                icon={<Clock className="h-5 w-5 text-warning" />}
-              />
+            <div className="mb-6">
+              <h1 className="text-3xl font-bold text-foreground mb-2">Reddit Analytics Deep Dive</h1>
+              <p className="text-muted-foreground">Comprehensive performance insights and business metrics</p>
             </div>
 
-            {/* Reddit Comments Table */}
-            <RedditTable />
+            {/* Comment Pipeline Funnel */}
+            <CommentFunnel />
+
+            {/* Engagement Metrics */}
+            <EngagementMetrics />
+
+            {/* Competitor Analysis */}
+            <CompetitorTracker />
+
+            {/* ROI & Business Metrics */}
+            <ROIMetrics />
           </main>
         </div>
       </div>
