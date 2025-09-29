@@ -1,3 +1,8 @@
+// --- PR Test Section ---
+// This section was added to test raising a Pull Request.
+// Remove or update as needed.
+// --- End PR Test Section ---
+
 // Empty file to prevent build errors. Use App.jsx as entry point.
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
