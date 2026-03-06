@@ -1,4 +1,3 @@
-// This file has been deleted.
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Clock, MessageSquare, ThumbsUp, TrendingUp } from "lucide-react";

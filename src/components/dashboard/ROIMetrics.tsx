@@ -1,4 +1,3 @@
-// This file has been deleted.
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { ArrowDownRight, ArrowUpRight, DollarSign, TrendingUp, Users } from "lucide-react";

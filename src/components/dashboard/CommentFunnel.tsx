@@ -1,4 +1,3 @@
-// This file has been deleted.
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { ArrowRight, TrendingDown, TrendingUp } from "lucide-react";
