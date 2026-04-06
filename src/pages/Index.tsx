@@ -1,6 +1,3 @@
-// This file has been deleted.
-
-
 import { CommentFunnel } from "@/components/dashboard/CommentFunnel";
 import { CompetitorTracker } from "@/components/dashboard/CompetitorTracker";
 import { DashboardHeader } from "@/components/dashboard/DashboardHeader";

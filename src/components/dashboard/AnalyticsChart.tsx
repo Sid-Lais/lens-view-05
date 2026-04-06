@@ -1,4 +1,3 @@
-// This file has been deleted.
 import { Card } from "@/components/ui/card";
 import { Bar, BarChart, CartesianGrid, Line, LineChart, ResponsiveContainer, XAxis, YAxis } from "recharts";
 

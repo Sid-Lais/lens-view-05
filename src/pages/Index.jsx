@@ -1,9 +1,9 @@
-import { CommentFunnel } from "@/components/dashboard-jsx/CommentFunnel";
-import { CompetitorTracker } from "@/components/dashboard-jsx/CompetitorTracker";
-import { DashboardHeader } from "@/components/dashboard-jsx/DashboardHeader";
-import { EngagementMetrics } from "@/components/dashboard-jsx/EngagementMetrics";
-import { ROIMetrics } from "@/components/dashboard-jsx/ROIMetrics";
-import { Sidebar } from "@/components/dashboard-jsx/Sidebar";
+import { CommentFunnel } from "@/components/dashboard/CommentFunnel";
+import { CompetitorTracker } from "@/components/dashboard/CompetitorTracker";
+import { DashboardHeader } from "@/components/dashboard/DashboardHeader";
+import { EngagementMetrics } from "@/components/dashboard/EngagementMetrics";
+import { ROIMetrics } from "@/components/dashboard/ROIMetrics";
+import { Sidebar } from "@/components/dashboard/Sidebar";
 
 function Index() {
   return (

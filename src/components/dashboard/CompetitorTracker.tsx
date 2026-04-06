@@ -1,4 +1,3 @@
-// This file has been deleted.
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Eye, Target, Users } from "lucide-react";
